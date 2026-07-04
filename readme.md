@@ -1,5 +1,14 @@
 # 🏥 MyHealthChain (K Health Care)
 
+
+Deployed link = https://ps-1-gdgnagpur-rulers.vercel.app/
+
+demo account:-
+email= kkhodke04@gmail.com
+pass = 09876543211234567890
+
+
+
 ### **Secure, AI-Powered Healthcare Orchestration & Records Platform**
 
 MyHealthChain is an intelligent, patient-centric healthcare platform designed to simplify medical record management, streamline clinical workflows, and automate emergency responses. By combining secure, decentralized data storage with advanced Artificial Intelligence (AI) and Machine Learning (ML), the platform connects patients, doctors, pharmacists, and hospitals into a single, cohesive healthcare ecosystem.
